@@ -21,3 +21,6 @@ def MyNat.add (m n : MyNat) : MyNat :=
 
 example : MyNat.add .one .one = .two := by
   rfl
+
+example (n : MyNat) : MyNat.add n .zero = n := by
+  rfl
